@@ -1,0 +1,52 @@
+year: 2027
+source: "Ministry of Home Affairs Notice 11483/TB-BNV (2026-10-09) for Tet & National Day 2027; Labour Code Art. 112 as amended by Law 52/2026/QH16 (effective 2027-03-01, adds 27/7 and 24/11)"
+holidays:
+  - date: "2027-01-01"
+    name: "Tết Dương Lịch (New Year's Day)"
+    category: FixedSolar
+  - date: "2027-02-04"
+    name: "Tết Nguyên Đán Đinh Mùi (28 Tết)"
+    category: Lunar
+  - date: "2027-02-05"
+    name: "Tết Nguyên Đán Đinh Mùi (29 Tết - Giao Thừa)"
+    category: Lunar
+  - date: "2027-02-06"
+    name: "Tết Nguyên Đán Đinh Mùi (Mùng 1)"
+    category: Lunar
+  - date: "2027-02-07"
+    name: "Tết Nguyên Đán Đinh Mùi (Mùng 2)"
+    category: Lunar
+  - date: "2027-02-08"
+    name: "Tết Nguyên Đán Đinh Mùi (Mùng 3)"
+    category: Lunar
+  - date: "2027-02-09"
+    name: "Tết Nguyên Đán Đinh Mùi (Mùng 4 - Nghỉ bù)"
+    category: Compensatory
+  - date: "2027-02-10"
+    name: "Tết Nguyên Đán Đinh Mùi (Mùng 5 - Nghỉ bù)"
+    category: Compensatory
+  - date: "2027-04-16"
+    name: "Giỗ Tổ Hùng Vương (10/3 Âm lịch)"
+    category: Lunar
+  - date: "2027-04-30"
+    name: "Ngày Giải Phóng Miền Nam (Reunification Day)"
+    category: FixedSolar
+  - date: "2027-05-01"
+    name: "Ngày Quốc Tế Lao Động (International Workers' Day)"
+    category: FixedSolar
+  - date: "2027-05-03"
+    name: "Ngày Quốc Tế Lao Động (Nghỉ bù)"
+    category: Compensatory
+  - date: "2027-07-27"
+    name: "Ngày Tổ quốc tri ân - Ngày Thương binh, Liệt sĩ"
+    category: FixedSolar
+  - date: "2027-09-02"
+    name: "Ngày Quốc Khánh (National Day)"
+    category: FixedSolar
+  - date: "2027-09-03"
+    name: "Ngày nghỉ lễ Quốc Khánh (National Day Adjacent Holiday)"
+    category: FixedSolar
+  - date: "2027-11-24"
+    name: "Ngày Văn hóa Việt Nam (Vietnam Culture Day)"
+    category: FixedSolar
+working_weekends: []
